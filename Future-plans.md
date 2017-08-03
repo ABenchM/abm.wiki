@@ -24,3 +24,67 @@ Work packages:
   * Integration into ABM (**Ankur -> later**).
   * Extension to Maven (**Ankur -> later**).
 * Browse collections, login, register (**Alex**).
+
+# Specification (JSON format)
+```
+{
+  "repositories":{ // list of existing repos.
+    "type":"array",
+    "required":false,
+    "items":{
+      "platform":{ // GitHub, BitBucket, ...
+        "type":"string",
+        "required":true
+      },
+      "repo_id":{
+        "type":"string",
+        "required":true
+      },
+      "url":{
+        "type":"string",
+        "required":true
+      },
+      "commit_id":{
+        "type":"string",
+        "required":true
+      }
+    }
+  },
+  "keywords":{ // search keywords.
+    "type":"array",
+    "required":false,
+    "items":{
+      "type":"string",
+    }
+  },
+  "filters":{ // filters to apply.
+    "type":"array",
+    "required":false,
+    "items":{
+      "filter_type":{ // GitHub filter, Hermes filter, etc.
+        "type":"string",
+        "required":true
+      },
+      "filter_id":{
+        "type":"string",
+        "required":true
+      },
+      "options":{
+        "type":"array",
+        "required":true,
+        "items":{ // **TODO(lisa)**: To define
+          "key":{
+            "type":"string",
+            "required":true
+          },
+          "value":{
+            "type":"string",
+            "required":true
+          }
+        }
+      },
+    }
+  }
+}
+```
+
