@@ -1,15 +1,13 @@
 ABM Database Schema
 
 1. "**user**" table is modified to add more fields, the “name” field is made the PRIMARY key to uniquely identify every user.
-
-1. a. For the > User Profile> , to edit the data.
+a. For the > User Profile> , to edit the data.
 The following fields are saved in the database:
 * affiliation
 * email
 * firstname
 * lastname
-
-1. b. To lock and unlock the user account, the following field is added:
+b. To lock and unlock the user account, the following field is added:
 * locked
 
 ***
