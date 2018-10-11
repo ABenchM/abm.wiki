@@ -33,3 +33,8 @@ Whereas the other fields in the "**collection**" table are as follows:
 * creation_date
 
 ***
+All the fields in the "**role**" table are as follows:
+* role_name - username of user/name of user group
+* role_type - 1: for all users, 2: user groups like UserAdmin,RegisteredUser etc.
+
+***
