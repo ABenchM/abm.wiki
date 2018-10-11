@@ -1,6 +1,6 @@
 ABM Database Schema
 
-The > **user** table is modified to add more fields, the “name” field is made the PRIMARY key to uniquely identify every user.
+The > **user**>  table is modified to add more fields, the “name” field is made the PRIMARY key to uniquely identify every user.
 
 1. For the > User Profile, to edit the data, the following fields are saved in the database
 
