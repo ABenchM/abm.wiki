@@ -25,16 +25,11 @@ The following fields are included
 * isActive - the status whether this collection is activated(1) / deactivated(0) 
 
 Whereas the other fields in the "**collection**" table are as follows:
-
-| Field         | Type         | Null | Key | Default |
-
-+---------------+--------------+------+-----+---------+
-
-| id            | varchar(255) | NO   | PRI | NULL    |       
-| description   | tinytext     | YES  |     | NULL    |       
-| name          | varchar(255) | YES  |     | NULL    |       
-| user          | varchar(255) | YES  |     | NULL    |       
-| privateStatus | tinyint(4)   | YES  |     | 0       |       
-| creation_date | datetime     | YES  |     | NULL    |       
+* id
+* description
+* name
+* user
+* privateStatus
+* creation_date
 
 ***
